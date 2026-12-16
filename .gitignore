@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Secrets and local config
+.env
+*.key
+
+# Local-only study notes
+docs/interview.md
+
+# Local cache and generated outputs
+.cache/
+reports/
+*.sqlite3
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/

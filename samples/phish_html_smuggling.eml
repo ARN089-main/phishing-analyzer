@@ -1,0 +1,25 @@
+Received: from relay-x.test (relay-x.test [203.0.113.52])
+	by mail.company.example with SMTP id smg01
+	for <employee@company.example>; Thu, 17 Dec 2026 11:02:00 +0530
+From: "DocuSign Notifications" <notify@doc-sign-portal.click>
+To: employee@company.example
+Subject: Action Required: Review Updated Invoice Immediately
+Date: Thu, 17 Dec 2026 11:01:20 +0530
+Message-ID: <smg-88@doc-sign-portal.click>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="SMGBOUND"
+
+--SMGBOUND
+Content-Type: text/plain; charset="utf-8"
+
+Please open the attached secure document to sign in to continue and review the updated invoice.
+Backup link: https://tinyurl.com/fake-test-link
+
+--SMGBOUND
+Content-Type: text/html; name="secure_invoice.html"
+Content-Disposition: attachment; filename="secure_invoice.html"
+Content-Transfer-Encoding: base64
+
+PCFET0NUWVBFIGh0bWw+PGh0bWw+PGJvZHk+PGZvcm0+PGlucHV0IHR5cGU9InBhc3N3b3JkIiBuYW1lPSJwdyI+PC9mb3JtPjxzY3JpcHQ+Ly8gc2FmZSB0ZXN0IHN0dWI6IGF0b2IoImFHVnNiRzg9Iik8L3NjcmlwdD48L2JvZHk+PC9odG1sPgo=
+
+--SMGBOUND--

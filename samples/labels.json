@@ -1,0 +1,12 @@
+{
+  "sample_benign.eml": "BENIGN",
+  "benign_internal_hr.eml": "BENIGN",
+  "benign_bulk_mailer.eml": "BENIGN",
+  "benign_invoice_pdf.eml": "BENIGN",
+  "sample_phish.eml": "MALICIOUS",
+  "phish_forged_auth_bec.eml": "MALICIOUS",
+  "phish_html_smuggling.eml": "MALICIOUS",
+  "phish_ip_punycode.eml": "MALICIOUS",
+  "phish_embedded_form.eml": "MALICIOUS",
+  "suspicious_shortener_urgent.eml": "SUSPICIOUS"
+}

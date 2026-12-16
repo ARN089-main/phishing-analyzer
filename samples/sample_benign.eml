@@ -1,0 +1,24 @@
+Authentication-Results: mail.company.example;
+	spf=pass smtp.mailfrom=newsletter.example;
+	dkim=pass header.d=newsletter.example;
+	dmarc=pass action=none header.from=newsletter.example
+Received: from mailer1.newsletter.example (mailer1.newsletter.example [198.51.100.20])
+	by mail.company.example with ESMTPS id abc123
+	for <employee@company.example>; Thu, 17 Dec 2026 09:00:00 +0530
+From: Engineering Weekly <digest@newsletter.example>
+To: employee@company.example
+Subject: Weekly Engineering Notes - Issue 42
+Date: Thu, 17 Dec 2026 08:59:45 +0530
+Message-ID: <issue-42@newsletter.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi team,
+
+Here are this week's engineering notes covering Linux log rotation,
+container networking basics, and our scheduled maintenance summary.
+
+Read the full issue at https://newsletter.example/issues/42
+
+Have a great week,
+Engineering Weekly Team

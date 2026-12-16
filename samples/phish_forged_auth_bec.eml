@@ -1,0 +1,28 @@
+Authentication-Results: mail.company.example;
+	spf=fail smtp.mailfrom=spoof-host.test;
+	dkim=fail header.d=company-exec.test;
+	dmarc=fail action=reject header.from=company-exec.test
+Authentication-Results: fake-relay.test;
+	spf=pass smtp.mailfrom=company-exec.test;
+	dkim=pass header.d=company-exec.test;
+	dmarc=pass header.from=company-exec.test
+Received: from fake-relay.test (fake-relay.test [203.0.113.88])
+	by mail.company.example with SMTP id bec001
+	for <finance@company.example>; Thu, 17 Dec 2026 10:15:00 +0530
+Received: from laptop.local (unknown [192.0.2.15])
+	by fake-relay.test with ESMTP id hop001; Thu, 17 Dec 2026 10:30:00 +0530
+From: "CEO Office" <exec@gmail.com>
+Reply-To: ceo.urgent.desk@yahoo.com
+Return-Path: <mailer@spoof-host.test>
+To: finance@company.example
+Subject: Urgent payment request - keep this confidential
+Date: Thu, 17 Dec 2026 10:14:00 +0530
+Message-ID: <bec-441@spoof-host.test>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Are you at your desk?
+
+Please process this payment right away via wire transfer to our new bank account.
+Keep this confidential until I finish my board meeting.
+Send me confirmation within 24 hours.

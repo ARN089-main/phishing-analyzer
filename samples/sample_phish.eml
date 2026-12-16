@@ -1,0 +1,37 @@
+Authentication-Results: mail.company.example;
+	spf=fail smtp.mailfrom=sender-box.test;
+	dkim=fail header.d=micros0ft-support.xyz;
+	dmarc=fail action=quarantine header.from=micros0ft-support.xyz
+Received: from unknown-relay.test (unknown-relay.test [203.0.113.45])
+	by mail.company.example with SMTP id xyz789
+	for <employee@company.example>; Thu, 17 Dec 2026 09:12:00 +0530
+From: "Microsoft IT Support" <alerts@micros0ft-support.xyz>
+Reply-To: helpdesk.verify@gmail.com
+Return-Path: <bounce@sender-box.test>
+To: employee@company.example
+Subject: URGENT: Action Required - Account Suspended Within 24 Hours
+Date: Thu, 17 Dec 2026 09:11:30 +0530
+Message-ID: <998811@gmail.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY123"
+
+--BOUNDARY123
+Content-Type: text/html; charset="utf-8"
+
+<html>
+<body>
+<p>Dear User,</p>
+<p>Unusual activity was detected. Your mailbox will be locked within 24 hours.</p>
+<p>Please <a href="https://micros0ft-secure-login.xyz/auth">https://login.microsoft.com/verify</a> to confirm your password immediately.</p>
+<div style="display:none">harmless filter bypass padding text</div>
+</body>
+</html>
+
+--BOUNDARY123
+Content-Type: application/pdf; name="invoice.pdf.exe"
+Content-Disposition: attachment; filename="invoice.pdf.exe"
+Content-Transfer-Encoding: base64
+
+TVotU0FGRS1URVNULVBBWUxPQUQtTk9ULUVYRUNVVEFCTEUK
+
+--BOUNDARY123--

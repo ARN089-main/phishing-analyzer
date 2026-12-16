@@ -1,0 +1,22 @@
+Authentication-Results: mail.company.example;
+	spf=pass smtp.mailfrom=company.example;
+	dkim=pass header.d=company.example;
+	dmarc=pass action=none header.from=company.example
+Received: from mail-out.company.example (mail-out.company.example [198.51.100.12])
+	by mail.company.example with ESMTPS id hr001
+	for <employee@company.example>; Wed, 16 Dec 2026 11:00:00 +0530
+From: HR Team <hr@company.example>
+To: employee@company.example
+Subject: Updated Holiday Calendar for 2027
+Date: Wed, 16 Dec 2026 10:59:50 +0530
+Message-ID: <holiday-2027@company.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello everyone,
+
+The updated 2027 holiday calendar is now available on the intranet portal:
+https://intranet.company.example/hr/holidays-2027
+
+Regards,
+HR Team

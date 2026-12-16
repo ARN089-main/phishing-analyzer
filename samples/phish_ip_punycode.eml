@@ -1,0 +1,21 @@
+Authentication-Results: mail.company.example;
+	spf=fail smtp.mailfrom=relay.test;
+	dkim=none;
+	dmarc=fail action=quarantine header.from=xn--pple-43d.example
+Received: from bad-sender.test (bad-sender.test [203.0.113.77])
+	by mail.company.example with SMTP id idn007
+	for <employee@company.example>; Thu, 17 Dec 2026 12:00:00 +0530
+From: "Apple Billing" <support@xn--pple-43d.example>
+To: employee@company.example
+Subject: Final Notice: Update Your Payment Method
+Date: Thu, 17 Dec 2026 11:59:30 +0530
+Message-ID: <idn-007@relay.test>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+We detected unauthorized access on your account.
+Verify now using one of the links below or your account will be closed:
+
+Direct login: http://203.0.113.77/login
+Backup link:  https://apple.com@evil-login.test/signin
+Support page: https://xn--pple-43d.example/billing

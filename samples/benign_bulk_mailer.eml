@@ -1,0 +1,22 @@
+Authentication-Results: mail.company.example;
+	spf=pass smtp.mailfrom=mailservice.example;
+	dkim=pass header.d=shop.example;
+	dmarc=pass action=none header.from=shop.example
+Received: from send1.mailservice.example (send1.mailservice.example [198.51.100.33])
+	by mail.company.example with ESMTPS id bulk99
+	for <employee@company.example>; Tue, 15 Dec 2026 14:20:00 +0530
+From: Cloud Books <updates@shop.example>
+Return-Path: <bounces@mailservice.example>
+To: employee@company.example
+Subject: Monthly Reading Recommendations
+Date: Tue, 15 Dec 2026 14:19:40 +0530
+Message-ID: <digest-dec@mailservice.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi there,
+
+Here are three recommended books on networking and Linux troubleshooting:
+https://shop.example/lists/december
+
+Unsubscribe anytime from your account preferences.
